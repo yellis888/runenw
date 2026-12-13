@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#080808"><title>NOMER GAME</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="head-balance"><strong id="coins">100 000 ₽</strong><small>Удача ×1.00</small></div><div class="head-actions"><span>⌕</span><span>▤</span><span>♧</span></div></header>
+  <section class="hero">
+    <div class="plate-stage"><div class="plate"><b id="lastplate">А 000 АА 77</b><small>RUS ▰</small></div><div class="reflection"></div></div>
+    <div class="rarity" id="lastrarity">ПЕРВЫЙ НОМЕР ЖДЁТ ТЕБЯ</div>
+    <div class="serial">№ 000 001</div>
+    <div class="price" id="lastprice">— ₽</div>
+    <div class="region">Регион 77 · Москва</div>
+    <div class="multipliers">Красивые цифры <b>×1</b> · Серия <b>×1</b></div>
+  </section>
+  <section class="level-line"><div><span>Уровень <b id="level">1</b> · <span id="xp">0 / 100 XP</span></span><span>Дальше: коллекция</span></div><div class="progress"><i id="xpbar"></i></div></section>
+  <section class="extra-line"><span>Коллекция номеров</span><span>Открыть гараж ›</span></section>
+  <div class="roll-row"><span class="roll-multi">×1</span><button class="primary" id="roll">Крутить <small>₽ 10 000</small></button><span class="case">◇<small>Кейс</small></span></div>
+  <nav>
+    <button class="nav active" data-tab="garage"><span>Игра</span></button>
+    <button class="nav" data-tab="garage"><span>Гараж</span></button>
+    <button class="nav" data-tab="market"><span>Магазин</span></button>
+    <button class="nav" data-tab="top"><span>Топ</span></button>
+    <button class="nav" data-tab="daily"><span>Профиль</span></button>
+  </nav>
+  <section id="content" class="content"></section>
+  <footer>NOMER GAME · Коллекционируй редкие номера</footer>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/static/app.js"></script>
+</body></html>
